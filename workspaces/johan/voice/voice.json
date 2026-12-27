@@ -1,0 +1,9 @@
+{
+  "voices": {
+    "openrp/fish-audio": {
+      "id": "bf322df2096a46f18c579d0baa36f41d",
+      "name": "Adrian",
+      "source": "preset"
+    }
+  }
+}

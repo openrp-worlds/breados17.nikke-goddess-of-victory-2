@@ -1,0 +1,9 @@
+{
+  "voices": {
+    "openrp/fish-audio": {
+      "id": "e3cd384158934cc9a01029cd7d278634",
+      "name": "Laura",
+      "source": "preset"
+    }
+  }
+}

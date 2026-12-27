@@ -1,0 +1,9 @@
+{
+  "voices": {
+    "openrp/fish-audio": {
+      "id": "9a9cf47702da476aa4629e2506d4a857",
+      "name": "Hannah",
+      "source": "preset"
+    }
+  }
+}

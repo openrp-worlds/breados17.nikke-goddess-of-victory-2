@@ -1,0 +1,9 @@
+{
+  "voices": {
+    "openrp/fish-audio": {
+      "id": "fa4c9eb3dccc4806b382b40d61c6b10a",
+      "name": "Sawyer",
+      "source": "preset"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "stickers": {
+    "neutral": {
+      "look": "calm, the everyday face"
+    },
+    "angry": {
+      "look": "angry, brows down"
+    },
+    "sad": {
+      "look": "sad, eyes down"
+    },
+    "shy": {
+      "look": "shy, blushing, looking away"
+    },
+    "smile": {
+      "look": "smiling softly"
+    },
+    "think": {
+      "look": "thinking it over"
+    }
+  }
+}

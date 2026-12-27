@@ -1,0 +1,25 @@
+{
+  "stickers": {
+    "neutral": {
+      "look": "calm, the everyday face"
+    },
+    "go": {
+      "look": "ready to go"
+    },
+    "no": {
+      "look": "refusing, unimpressed"
+    },
+    "pain": {
+      "look": "hurt, and hiding it badly"
+    },
+    "sad": {
+      "look": "sad, eyes down"
+    },
+    "smile": {
+      "look": "smiling softly"
+    },
+    "worry": {
+      "look": "worried"
+    }
+  }
+}

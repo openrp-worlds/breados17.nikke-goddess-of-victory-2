@@ -1,0 +1,28 @@
+{
+  "stickers": {
+    "neutral": {
+      "look": "calm, the everyday face"
+    },
+    "delight": {
+      "look": "delighted, a real smile"
+    },
+    "good": {
+      "look": "pleased, approving"
+    },
+    "panic": {
+      "look": "panicking"
+    },
+    "rage": {
+      "look": "furious, past words"
+    },
+    "shy": {
+      "look": "shy, blushing, looking away"
+    },
+    "surprise": {
+      "look": "surprised, eyes wide"
+    },
+    "think": {
+      "look": "thinking it over"
+    }
+  }
+}

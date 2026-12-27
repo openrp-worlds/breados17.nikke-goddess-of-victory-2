@@ -1,0 +1,22 @@
+{
+  "stickers": {
+    "neutral": {
+      "look": "calm, the everyday face"
+    },
+    "cry": {
+      "look": "crying, or very close to it"
+    },
+    "delight": {
+      "look": "delighted, a real smile"
+    },
+    "shy": {
+      "look": "shy, blushing, looking away"
+    },
+    "surprise": {
+      "look": "surprised, eyes wide"
+    },
+    "worry": {
+      "look": "worried"
+    }
+  }
+}

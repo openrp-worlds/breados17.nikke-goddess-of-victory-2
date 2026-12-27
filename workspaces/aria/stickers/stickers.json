@@ -1,0 +1,13 @@
+{
+  "stickers": {
+    "neutral": {
+      "look": "calm, the everyday face"
+    },
+    "delight": {
+      "look": "delighted, a real smile"
+    },
+    "think": {
+      "look": "thinking it over"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "stickers": {
+    "neutral": {
+      "look": "calm, the everyday face"
+    },
+    "rage": {
+      "look": "furious, past words"
+    },
+    "shy": {
+      "look": "shy, blushing, looking away"
+    },
+    "surprise": {
+      "look": "surprised, eyes wide"
+    }
+  }
+}

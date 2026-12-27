@@ -1,0 +1,19 @@
+{
+  "stickers": {
+    "neutral": {
+      "look": "calm, the everyday face"
+    },
+    "cry": {
+      "look": "crying, or very close to it"
+    },
+    "delight": {
+      "look": "delighted, a real smile"
+    },
+    "pain": {
+      "look": "hurt, and hiding it badly"
+    },
+    "think": {
+      "look": "thinking it over"
+    }
+  }
+}

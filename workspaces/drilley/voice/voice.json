@@ -1,0 +1,9 @@
+{
+  "voices": {
+    "openrp/fish-audio": {
+      "id": "f3a2b90078d54a65af4b95f63bc7798e",
+      "name": "Sheila",
+      "source": "preset"
+    }
+  }
+}

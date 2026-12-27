@@ -1,0 +1,40 @@
+{
+  "stickers": {
+    "neutral": {
+      "look": "calm, the everyday face"
+    },
+    "angry": {
+      "look": "angry, brows down"
+    },
+    "bad": {
+      "look": "not impressed at all"
+    },
+    "delight": {
+      "look": "delighted, a real smile"
+    },
+    "good": {
+      "look": "pleased, approving"
+    },
+    "no": {
+      "look": "refusing, unimpressed"
+    },
+    "pain": {
+      "look": "hurt, and hiding it badly"
+    },
+    "rage": {
+      "look": "furious, past words"
+    },
+    "sad": {
+      "look": "sad, eyes down"
+    },
+    "shy": {
+      "look": "shy, blushing, looking away"
+    },
+    "smile": {
+      "look": "smiling softly"
+    },
+    "surprise": {
+      "look": "surprised, eyes wide"
+    }
+  }
+}

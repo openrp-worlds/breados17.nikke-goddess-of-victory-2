@@ -1,0 +1,9 @@
+{
+  "voices": {
+    "openrp/fish-audio": {
+      "id": "b347db033a6549378b48d00acb0d06cd",
+      "name": "Selene",
+      "source": "preset"
+    }
+  }
+}

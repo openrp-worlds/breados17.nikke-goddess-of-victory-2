@@ -1,0 +1,38 @@
+{
+  "name": "nikke-goddess-of-victory-2",
+  "displayName": "NIKKE: Goddess of Victory",
+  "version": "1.8.1",
+  "description": "The Ark, the Outpost and the surface above them: 149 characters with their own memories, 199 places on one map, and a Christmas party in two days. You are the Commander.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/openrp-worlds/breados17.nikke-goddess-of-victory-2.git"
+  },
+  "private": true,
+  "kazusa": {
+    "cover": "shared/cover.webp",
+    "avatar": "shared/avatar.webp",
+    "systemAgent": "shifty",
+    "defaultCharacters": [
+      "rapi",
+      "anis",
+      "neon",
+      "eunhwa"
+    ],
+    "defaultUserCharacter": "commander",
+    "config": {
+      "welcome": [
+        "Commander, this is Shifty. Comms are clear, and I'll be your operator for all of this.",
+        "It's the morning of 22 December. Your squad is up, and time is paused. Pick a speed at the top of the screen when you're ready for the day to start.",
+        "If you want anything changed, or someone else brought in, just call me. That's what I'm here for."
+      ],
+      "user": {
+        "id": "user:commander",
+        "name": "Commander"
+      },
+      "world": {
+        "title": "NIKKE: Goddess of Victory",
+        "summary": "An underground city, the outpost beside it, and a lost world overhead."
+      }
+    }
+  }
+}
